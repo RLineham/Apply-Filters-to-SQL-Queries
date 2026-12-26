@@ -1,4 +1,4 @@
-<Back to Profile(https://github.com/RLineham/RLineham)
+[<Back to Profile](https://github.com/RLineham/RLineham)
 # Apply Filters to SQL Queries
 
 ## Project description
