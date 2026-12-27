@@ -42,7 +42,7 @@ Using the SQL to query the employees table using the WHERE action to only return
     SELECT *
     FROM employees
     WHERE NOT department = ‘Information Technology’;
-Using the NOT action in SQL to retrieve all employees that does not constrain the specified string in the department column. 
+Using the NOT action in SQL to retrieve all employees that does not contain the specified string in the department column. 
 
 ## Summary
 Overall, SQL filters are useful as they allow you to efficiently find information held within a database that would be too time consuming to find manually. It is also important to have an understanding of SQL filters to ensure I can properly defend against tactics of malicious actors such as SQL injection attacks.
